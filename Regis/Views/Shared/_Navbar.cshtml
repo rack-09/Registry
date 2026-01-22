@@ -1,0 +1,94 @@
+﻿   <!--- Sidemenu -->
+<div id="sidebar-menu">
+    <!-- Left Menu Start -->
+    <ul class="metismenu list-unstyled" id="side-menu">
+        <li class="menu-title">Menu</li>
+
+        <li>
+            <a class="waves-effect" asp-action="Index" asp-controller="Home">
+
+                <i class="ri-dashboard-line"></i>
+                <span class="badge rounded-pill bg-success float-end">3</span>
+                <span>Dashboard</span>
+
+            </a>
+        </li>
+        <li>
+            <a href="javascript: void(0);" class="has-arrow waves-effect">
+                <i class="ri-mail-send-line"></i>
+                <span>Correspondent</span>
+            </a>
+            <ul class="sub-menu" aria-expanded="false">
+                <li><a href="#">Incoming Mail</a></li>
+                <li><a href="#">Outgoing Mail</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="javascript: void(0);" class="has-arrow waves-effect">
+                <i class="ri-store-2-line"></i>
+                <span>Filing</span>
+            </a>
+            <ul class="sub-menu" aria-expanded="false">
+            </ul>
+        </li>
+        <li>
+            <a href="javascript: void(0);" class="has-arrow waves-effect">
+                <i class="ri-bar-chart-line"></i>
+                <span>Report</span>
+            </a>
+            <ul class="sub-menu" aria-expanded="false">
+            </ul>
+        </li>
+
+        <!--File setup-->
+        <li>
+            <a href="javascript: void(0);" class="has-arrow waves-effect">
+                <i class="ri-profile-line"></i>
+                <span>File Setup</span>
+            </a>
+            <ul class="sub-menu" aria-expanded="false">
+                <li><a href="#">Starter Page</a></li>
+                <li><a href="#">Maintenance</a></li>
+                <li><a href="#">Coming Soon</a></li>
+                <li><a href="#">Timeline</a></li>
+            </ul>
+        </li>
+
+        <!--User Setup-->
+        <li>
+            <a href="javascript: void(0);" class="has-arrow waves-effect">
+                <i class="ri-account-circle-line"></i>
+                <span>Users</span>
+            </a>
+            <ul class="sub-menu" aria-expanded="false">
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Register</a></li>
+                <li><a href="#">Recover Password</a></li>
+                <li><a href="#">Lock Screen</a></li>
+            </ul>
+        </li>
+        <!--General Setup-->
+
+        <li>
+            <a href="javascript: void(0);" class="has-arrow waves-effect">
+                <i class="ri-profile-line"></i>
+                <span>General Setup</span>
+            </a>
+            <ul class="sub-menu" aria-expanded="false">
+                <li>
+
+                    <a asp-controller="OfficeUnit" asp-action="Index">Office Unit</a>
+                </li>
+                <li>
+                    <a asp-action="Index" asp-controller="Cabinets">Cabinet</a>
+                </li>
+                <li>
+                    <a asp-action="Index" asp-controller="Drawers">Drawer</a>
+                </li>
+                <li><a href="#">Timeline</a></li>
+            </ul>
+        </li>
+
+    </ul>
+</div>
